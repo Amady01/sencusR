@@ -1,0 +1,271 @@
+[
+    {
+        "variable": "B01",
+        "description": "Numéro d'ordre",
+        "type": "Numérique",
+        "modalites": {}
+    },
+    {
+        "variable": "B02",
+        "description": "Prénoms et Nom",
+        "type": "Texte",
+        "modalites": {}
+    },
+    {
+        "variable": "B04",
+        "description": "Lien de parenté avec le chef de ménage",
+        "type": "Catégoriel",
+        "modalites": {
+            "01": "Chef de ménage",
+            "02": "Epouse (ou époux) du CM",
+            "03": "Fils ou fille du CM",
+            "04": "Frère ou Sœur du CM",
+            "05": "Père ou Mère du CM",
+            "06": "Petit(e)s fils/fille du CM",
+            "07": "Neveu/Nièce du CM",
+            "08": "Oncle/Tante du CM",
+            "09": "Belle fille/Beau-fils du CM",
+            "10": "Autres parents du CM",
+            "11": "Domestique",
+            "00": "Sans lien de parenté avec le CM"
+        }
+    },
+    {
+        "variable": "B06",
+        "description": "Sexe",
+        "type": "Catégoriel",
+        "modalites": {
+            "1": "Masculin",
+            "2": "Féminin"
+        }
+    },
+    {
+        "variable": "B07",
+        "description": "Date de naissance (Jour, Mois, Année)",
+        "type": "Date",
+        "modalites": {}
+    },
+    {
+        "variable": "B08",
+        "description": "Âge révolu",
+        "type": "Numérique",
+        "modalites": {}
+    },
+    {
+        "variable": "B10",
+        "description": "Possession d'acte de naissance ou jugement supplétif",
+        "type": "Catégoriel",
+        "modalites": {
+            "1": "Bulletin de naissance",
+            "2": "Jugement supplétif",
+            "3": "Aucun",
+            "8": "NSP"
+        }
+    },
+    {
+        "variable": "B11",
+        "description": "Situation de résidence",
+        "type": "Catégoriel",
+        "modalites": {
+            "1": "Résident Présent",
+            "2": "Résident Absent",
+            "3": "Visiteur"
+        }
+    },
+    {
+        "variable": "B14",
+        "description": "Motif du déplacement (résidence il y a 5 ans)",
+        "type": "Catégoriel",
+        "modalites": {
+            "1": "Des conflits armés (guerres)",
+            "2": "Une situation d'inondation ou de sinistre",
+            "3": "Des raisons purement professionnelles",
+            "4": "La recherche d'emploi",
+            "5": "Des raisons d'études ou apprentissage",
+            "6": "Des raisons familiales",
+            "7": "Des questions de santé",
+            "8": "Des raisons religieuses ou sociales",
+            "9": "Autres raisons"
+        }
+    },
+    {
+        "variable": "B16",
+        "description": "Nationalité",
+        "type": "Texte",
+        "modalites": {}
+    },
+    {
+        "variable": "B17",
+        "description": "Ethnie",
+        "type": "Catégoriel",
+        "modalites": {
+            "1": "Baïnouck",
+            "2": "Balante",
+            "3": "Bambara",
+            "4": "Bassari",
+            "5": "Bédick",
+            "6": "Coniagui",
+            "7": "Créole",
+            "8": "Diola",
+            "9": "Foulbé/Fula",
+            "10": "Foulbé/Laobé",
+            "11": "Foulbé/Peul",
+            "12": "Foulbé/Toucouleur",
+            "13": "Lébou",
+            "14": "Mancagne",
+            "15": "Manding",
+            "16": "Malinké",
+            "17": "Diakhanké",
+            "18": "Badiaranké",
+            "19": "Khassonké",
+            "20": "Dialonké",
+            "21": "Sarakholé",
+            "22": "Manjaag",
+            "23": "Maure",
+            "24": "Sérer",
+            "25": "Socé",
+            "26": "Soninké",
+            "27": "Soussou",
+            "28": "Tandanké",
+            "29": "Wolof",
+            "99": "Autres ethnies (à préciser)"
+        }
+    },
+    {
+        "variable": "B18",
+        "description": "1ère langue parlée",
+        "type": "Catégoriel",
+        "modalites": {
+            "00": "Langage des signes",
+            "01": "wolof",
+            "02": "pulaar",
+            "03": "sereer sine",
+            "04": "joola",
+            "05": "mándienka",
+            "06": "sóninké",
+            "34": "Anglais",
+            "35": "Arabe",
+            "38": "Français"
+        }
+    },
+    {
+        "variable": "B20",
+        "description": "Religion",
+        "type": "Catégoriel",
+        "modalites": {
+            "01": "Musulman - Khadre",
+            "02": "Musulman - Tidiane",
+            "03": "Musulman - Mouride",
+            "04": "Musulman - Layènne",
+            "05": "Al falah/Daroul istikhama",
+            "06": "Ibadou rahmane (JIR)",
+            "07": "Rassemblement islamique du Sénégal",
+            "08": "Salafiste n'appartenant pas à un groupe",
+            "09": "Ahmadiyyah",
+            "10": "Chiite",
+            "11": "Autre musulman",
+            "12": "Chrétien - Catholique",
+            "13": "Chrétien - Protestant",
+            "14": "Autre chrétien",
+            "15": "Religion traditionnelle",
+            "00": "Sans religion, les athées",
+            "99": "Autre religion"
+        }
+    },
+    {
+        "variable": "B21",
+        "description": "Difficultés à voir, même s'il porte des lunettes",
+        "type": "Catégoriel",
+        "modalites": {
+            "0": "Non, pas de difficulté",
+            "1": "Oui, quelques difficultés",
+            "2": "Oui, beaucoup de difficultés",
+            "3": "Pas du tout capable de la faire"
+        }
+    },
+    {
+        "variable": "B33",
+        "description": "Diplôme le plus élevé obtenu",
+        "type": "Catégoriel",
+        "modalites": {
+            "00": "Aucun",
+            "01": "CFEE/CEPE",
+            "02": "DFEM/BFEM",
+            "03": "CAP",
+            "04": "BEP/BEPC",
+            "05": "BP",
+            "06": "BT",
+            "07": "BAC",
+            "08": "DTS",
+            "09": "DUT",
+            "10": "BTS",
+            "11": "DUEL, DEUG, DUES",
+            "12": "LICENCE",
+            "13": "MAITRISE",
+            "14": "MASTER",
+            "15": "DEA, DESS",
+            "16": "DIPLOME D'INGENIEUR",
+            "17": "DOCTORAT",
+            "99": "Ne sait pas"
+        }
+    },
+    {
+        "variable": "B34",
+        "description": "Alphabétisation (sait lire et écrire dans l'une de ces langues)",
+        "type": "Catégoriel",
+        "modalites": {
+            "00": "Braille",
+            "01": "Français",
+            "02": "Arabe",
+            "03": "wolof",
+            "04": "pulaar"
+        }
+    },
+    {
+        "variable": "B36",
+        "description": "Situation par rapport à l'occupation",
+        "type": "Catégoriel",
+        "modalites": {
+            "1": "Occupé",
+            "2": "chômeur ayant travaillé",
+            "3": "A la recherche d'un premier emploi",
+            "4": "Occupé au foyer",
+            "5": "Etudiant/Elève",
+            "6": "Rentier",
+            "7": "Personne pensionnée (FNR ou IPRES)",
+            "8": "Personne du 3e age non pensionnée",
+            "9": "Autres inactifs"
+        }
+    },
+    {
+        "variable": "B38",
+        "description": "Situation dans l'occupation principale",
+        "type": "Catégoriel",
+        "modalites": {
+            "01": "Travailleur indépendant",
+            "02": "Employeur/Patron",
+            "03": "Salarié/Employé permanent",
+            "04": "Salarié/Employé temporaire",
+            "05": "Apprenti",
+            "06": "Aide familial"
+        }
+    },
+    {
+        "variable": "B41",
+        "description": "Etat matrimonial",
+        "type": "Catégoriel",
+        "modalites": {
+            "00": "Monogame",
+            "01": "Poly/1ère épouse",
+            "02": "Poly/2e épouse",
+            "03": "Poly/3e épouse",
+            "04": "Poly/4e épouse",
+            "05": "Poly/5e épouse ou plus",
+            "06": "Célibataire",
+            "07": "Veuf/Veuve",
+            "08": "Divorcé(e)",
+            "09": "Union libre (concubinage)",
+            "10": "Séparé(e)"
+        }
+    }
+]

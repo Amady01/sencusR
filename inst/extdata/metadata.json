@@ -1,0 +1,56 @@
+[
+    {
+        "id": 1988,
+        "year": 1988,
+        "name": "RGPH-2",
+        "description": "Recensement Général de la Population et de l'Habitat 1988",
+        "file_name": "RGPH-1988.csv",
+        "url": "https://github.com/Amady01/sencus/releases/download/version0.1/RGPH-1988.csv",
+        "format": "csv"
+    },
+    {
+        "id": 2002,
+        "year": 2002,
+        "name": "RGPH-3",
+        "description": "Recensement Général de la Population et de l'Habitat 2002",
+        "file_name": "RGPH-2002_4.csv",
+        "url": "https://github.com/Amady01/sencus/releases/download/version0.1/RGPH-2002_4.csv",
+        "format": "csv"
+    },
+    {
+        "id": 2013,
+        "year": 2013,
+        "name": "RGPH-4",
+        "description": "Recensement Général de la Population, de l'Habitat, de l'Agriculture et de l'Elevage 2013",
+        "file_name": "Repertoire_RGPHAE_2013.03062024.1.csv",
+        "url": "https://github.com/Amady01/sencus/releases/download/version0.1/Repertoire_RGPHAE_2013.03062024.1.csv",
+        "format": "csv"
+    },
+    {
+        "id": 2023,
+        "year": 2023,
+        "name": "RGPH-5",
+        "description": "Recensement Général de la Population et de l'Habitat 2023",
+        "file_name": "RGPH-2023.csv",
+        "url": "https://github.com/Amady01/sencus/releases/download/version0.1/RGPH-2023.csv",
+        "format": "csv"
+    },
+    {
+        "id": "projection",
+        "year": 2018,
+        "name": "POP-PROJ",
+        "description": "Projections et évolutions démographiques (1968-2018)",
+        "file_name": "POP-PROJECT.csv",
+        "url": "https://github.com/Amady01/sencus/releases/download/version0.1/POP-PROJECT.csv",
+        "format": "csv"
+    },
+    {
+        "id": "coordonnées",
+        "year": 0,
+        "name": "COORD-GEO",
+        "description": "Coordonnées Géographiques des Localités",
+        "file_name": "Coordonnees_Geographiques_Localites.xls",
+        "url": "https://github.com/Amady01/sencus/releases/download/version0.1/Coordonnees_Geographiques_Localites.xls",
+        "format": "xls"
+    }
+]
