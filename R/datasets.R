@@ -2,7 +2,7 @@
 #' @keywords internal
 load_metadata <- function() {
   # Chemin vers le fichier interne au package
-  meta_path <- system.file("extdata", "metadata.json", package = "sencensusR")
+  meta_path <- system.file("extdata", "metadata.json", package = "sencensus")
   if (meta_path == "") {
     stop("Fichier metadata.json introuvable dans le package.")
   }

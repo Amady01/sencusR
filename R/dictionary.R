@@ -5,7 +5,7 @@
 #' @export
 get_dictionary <- function(year) {
   filename <- sprintf("dict_%s.json", year)
-  dict_path <- system.file("extdata", filename, package = "sencensusR")
+  dict_path <- system.file("extdata", filename, package = "sencensus")
   
   if (dict_path == "") {
     stop(sprintf("Dictionnaire introuvable pour l'annee %s", year))

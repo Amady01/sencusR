@@ -1,7 +1,7 @@
 #' Obtenir le dossier de cache
 #' @keywords internal
 get_cache_dir <- function() {
-  cache_dir <- tools::R_user_dir("sencensusR", which = "cache")
+  cache_dir <- tools::R_user_dir("sencensus", which = "cache")
   if (!dir.exists(cache_dir)) {
     dir.create(cache_dir, recursive = TRUE, showWarnings = FALSE)
   }
