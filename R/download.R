@@ -3,6 +3,11 @@
 #' @param dataset_id L'identifiant du dataset (ex: 2013, "projection")
 #' @param force Telecharger meme si le fichier est deja en cache
 #' @export
+#' @examples
+#' \dontrun{
+#' download("projection")
+#' download(2023, force = TRUE)
+#' }
 download <- function(dataset_id, force = FALSE) {
   info <- get_dataset_info(dataset_id)
   url <- info$url

@@ -2,9 +2,8 @@ Package: sencensus
 Type: Package
 Title: Acces Aux Donnees Du Recensement Du Senegal
 Version: 0.1.0
-Author: Amadou SALL <amadymail01@mureno.io>
-Maintainer: Amadou SALL <amadymail01@mureno.io>
-Description: Un package R permettant de telecharger et d'analyser facilement les donnees des recensements et autres donnees demographiques du Senegal.
+Authors@R: person(given = "Amadou", family = "SALL", role = c("aut", "cre"), email = "amadymail01@mureno.io", comment = c(ORCID = "0009-0003-1192-2967"))
+Description: Fournit des fonctions pour telecharger, mettre en cache et analyser les donnees des recensements et autres statistiques demographiques du Senegal. Il interagit avec les versions de donnees publiques pour faciliter leur chargement direct dans l'environnement R.
 License: MIT + file LICENSE
 Encoding: UTF-8
 RoxygenNote: 7.2.3

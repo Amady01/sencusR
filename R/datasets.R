@@ -13,6 +13,10 @@ load_metadata <- function() {
 #'
 #' @return Un dataframe listant les annees et descriptions des recensements.
 #' @export
+#' @examples
+#' \donttest{
+#' list_census()
+#' }
 list_census <- function() {
   meta <- load_metadata()
   if (nrow(meta) > 0) {
@@ -38,6 +42,11 @@ get_dataset_info <- function(dataset_id) {
 #' @param dataset_id L'identifiant (ex: 2013, "projection", "coordonnées")
 #' @return Un data.frame ou tibble avec les donnees
 #' @export
+#' @examples
+#' \donttest{
+#' # Doit etre precede par un telechargement avec download()
+#' # load_dataset("projection")
+#' }
 load_dataset <- function(dataset_id) {
   info <- get_dataset_info(dataset_id)
   filename <- info$file_name
