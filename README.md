@@ -1,10 +1,20 @@
 # sencensus (R Package)
 
+[![CRAN status](https://www.r-pkg.org/badges/version/sencensus)](https://CRAN.R-project.org/package=sencensus)
+
 Un package R permettant de télécharger et d'analyser facilement les données des recensements et autres données démographiques du Sénégal (RGPH). Ce package est l'équivalent du package Python `sencensus`.
 
 ## Installation
 
-Le package R n'est pas encore sur le CRAN. Vous pouvez l'installer directement depuis GitHub en utilisant le package `remotes` :
+Le package est officiellement disponible sur le [CRAN](https://CRAN.R-project.org/package=sencensus). Vous pouvez l'installer directement depuis R :
+
+```R
+install.packages("sencensus")
+```
+
+### Version de développement (GitHub)
+
+Si vous souhaitez installer la version de développement directement depuis GitHub, utilisez le package `remotes` :
 
 ```R
 # Installer le package 'remotes' s'il n'est pas déjà installé
